@@ -51,6 +51,127 @@ window.NM_SITE = {
 
 window.NM_GAMES = [
   {
+    slug: "yall-got-balls",
+    title: "Y'all Got Balls?",
+    status: "demo",
+    cover: "assets/games/yall-got-balls.jpg",
+    accent: "magenta",
+    engine: "HTML5",
+    tags: ["2D", "autobattler", "roguelite"],
+    desc: {
+      pl: "Chaotyczny autobattler o loterii. Skreślasz numery na kuponie, bęben losuje kulki, a każda kulka to mały potworek Rollie. Wylosowane i skreślone walczą za ciebie. Wylosowane, których nie skreśliłeś, walczą przeciwko tobie.",
+      en: "A chaotic lottery autobattler. Circle numbers on your ticket, the drum draws the balls, and every ball is a little monster called a Rollie. Drawn and circled ones fight for you. Drawn ones you missed fight against you."
+    },
+    play: "games/yall-got-balls/",
+    // Formularz wishlisty w beehiiv (id formularza).
+    wishlist: "da4a80dd-6339-4cd3-a9f3-cdff7f39897b",
+    note: { pl: "Ok. 3 MB, ładuje się od razu. Dźwięk startuje po pierwszym kliknięciu.",
+            en: "About 3 MB, loads instantly. Sound starts after your first click." },
+    controls: [
+      { k: "LPM / LMB", pl: "skreślanie numerów, kupowanie, celowanie armatą", en: "circle numbers, buy, aim the cannon" },
+      { k: "Spacja / Space", pl: "strzał z armaty w walce", en: "fire the cannon in a fight" },
+      { k: "Esc", pl: "menu (gra czeka, aż wrócisz)", en: "menu (the run waits for you)" }
+    ],
+    // Zrzuty 1920x1080 z gry (P:\Gry\Balls)
+    shots: ["menu", "ticket", "draw", "unroll", "buzzsaw", "kaboom", "boulder", "boss",
+            "aftermath", "shop", "coupon", "reward", "notebook", "practice", "end"],
+    about: {
+      en: {
+        tagline: "Pick your numbers. The ones you miss fight against you.",
+        intro: "Welcome to the Lucky Drum, the only lottery where the balls fight back. Every numbered ball is a Rollie, a cute little monster curled up and waiting to be drawn. Fill your ticket, pull the crank and pray. The numbers you circled unroll on your side. The numbers you missed unroll on the other side, and they are not happy about it.",
+        sections: [
+          { title: "Fill your ticket", shot: 2,
+            text: "Your drum holds a handful of Rollies, but you can only circle a few. Each card shows who they are and what they do. Pick the ones you trust, and remember: anything you leave out can still be drawn, just not for you." },
+          { title: "Pull the crank", shot: 3,
+            text: "The Lucky Drum spins, the balls rattle and pop out of the chute one by one. Circled and drawn means fighting for you. Missed and drawn means fighting against you. Every draw is a small bet you already made." },
+          { title: "Unroll and fight", shot: 5,
+            text: "The fight plays itself, and every Rollie has a signature move. Prickle turns into a red-hot buzzsaw, Pebble rolls foes flat as pancakes, Bonk sends them flying like bowling pins and Shellby slides around like a hockey puck.",
+            bullets: ["Cute balls, cartoon carnage: blood, bruises, knocked-out teeth and the odd Rollie cut in half.",
+                      "Prefer it clean? Turn cartoon gore off in the main menu."] },
+          { title: "Fire the cannon", shot: 6,
+            text: "You are not just watching. Fire Power Balls from your cannon into the fight. Some help your Rollies, some wreck the enemy, and every Rollie reacts to each one in its own way." },
+          { title: "Build your drum", shot: 10,
+            text: "Between fights, spend coins in the Ball Shop. Buy new Rollies, upgrade the ones you always pick, drop the weak ones so your picks hit more often, paint balls with modifiers and collect charms. Same family on one side powers up at 2, 3 and 4." },
+          { title: "Catch them all, one run at a time", shot: 13,
+            text: "Beat bosses, hit goals and unlock new Rollies and Power Balls. Your Notebook shows every Rollie up close, which combos you found and what is still hiding as a silhouette." }
+        ],
+        features: [
+          "A lottery drum autobattler where your own missed numbers turn against you",
+          "20 Rollies in 5 families, each with its own signature move and personality",
+          "10 Power Balls to fire from your cannon, and 200 combos to discover",
+          "15 rounds with bosses on rounds 5, 10 and 15",
+          "Ball Shop with upgrades, modifiers, charms and extra draws",
+          "Unlocks between runs and a Notebook with practice fights",
+          "A playground on the title screen where your Rollies wait to be poked",
+          "Cartoon gore you can switch off",
+          "Leave to the menu at any time and continue exactly where you were",
+          "Progress saves automatically in your browser"
+        ]
+      },
+      pl: {
+        tagline: "Skreśl numery. Te, które pominiesz, walczą przeciwko tobie.",
+        intro: "Witaj przy Lucky Drum, jedynej loterii, w której kulki oddają. Każda kulka z numerem to Rollie, mały potworek zwinięty w kłębek i czekający na losowanie. Wypełnij kupon, zakręć korbką i módl się. Numery, które skreśliłeś, rozwijają się po twojej stronie. Te, które pominąłeś, rozwijają się po drugiej stronie i nie są z tego zadowolone.",
+        sections: [
+          { title: "Wypełnij kupon", shot: 2,
+            text: "W bębnie masz kilka Rollies, ale skreślić możesz tylko część. Każda karta pokazuje, kim jest dany Rollie i co robi. Wybierz tych, którym ufasz, i pamiętaj: każdy, kogo pominiesz, dalej może zostać wylosowany, tylko już nie dla ciebie." },
+          { title: "Zakręć korbką", shot: 3,
+            text: "Lucky Drum się kręci, kulki grzechoczą i wyskakują z rury jedna po drugiej. Skreślona i wylosowana walczy za ciebie. Pominięta i wylosowana walczy przeciwko tobie. Każde losowanie to mały zakład, który już postawiłeś." },
+          { title: "Rozwiń i walcz", shot: 5,
+            text: "Walka toczy się sama, a każdy Rollie ma swój popisowy ruch. Prickle zamienia się w rozgrzaną do czerwoności piłę tarczową, Pebble rozjeżdża wrogów na naleśnik, Bonk rozbija ich jak kręgle, a Shellby sunie po arenie jak krążek hokejowy.",
+            bullets: ["Słodkie kulki, kreskówkowa rzeź: krew, siniaki, wybite zęby i niejeden Rollie przecięty na pół.",
+                      "Wolisz bez krwi? Wyłącz gore w menu głównym."] },
+          { title: "Strzelaj z armaty", shot: 6,
+            text: "Nie tylko patrzysz. Strzelaj w walkę Power Ballami z armaty. Jedne pomagają twoim Rollies, inne demolują wrogów, a każdy Rollie reaguje na każdą kulkę po swojemu." },
+          { title: "Buduj swój bęben", shot: 10,
+            text: "Między walkami wydawaj monety w sklepie z kulkami. Kupuj nowe Rollies, ulepszaj tych, których zawsze skreślasz, wyrzucaj słabych, żeby twoje numery częściej wypadały, maluj kulki modyfikatorami i zbieraj amulety. Ta sama rodzina po jednej stronie dostaje bonus przy 2, 3 i 4." },
+          { title: "Odkrywaj ich run po runie", shot: 13,
+            text: "Pokonuj bossów, wykonuj cele i odblokowuj nowych Rollies i Power Balle. Notatnik pokazuje każdego Rollie z bliska, jakie combo już znalazłeś i co wciąż chowa się jako sylwetka." }
+        ],
+        features: [
+          "Autobattler z bębnem loteryjnym, w którym twoje pominięte numery obracają się przeciwko tobie",
+          "20 Rollies w 5 rodzinach, każdy z własnym popisowym ruchem i charakterem",
+          "10 Power Balli do strzelania z armaty i 200 combo do odkrycia",
+          "15 rund z bossami w rundach 5, 10 i 15",
+          "Sklep z ulepszeniami, modyfikatorami, amuletami i dodatkowymi losowaniami",
+          "Odblokowania między runami i Notatnik z walkami pokazowymi",
+          "Wybieg na ekranie głównym, gdzie twoje Rollies czekają, aż je szturchniesz",
+          "Kreskówkowe gore, które można wyłączyć",
+          "Wyjście do menu w każdej chwili i powrót dokładnie tam, gdzie byłeś",
+          "Postęp zapisuje się automatycznie w przeglądarce"
+        ]
+      }
+    },
+    // Devlog (tylko po angielsku)
+    devlog: [
+      {
+        version: "0.1",
+        date: "2026-12-05",
+        title: "The drum is open: first playable demo",
+        intro: "The first public demo of Y'all Got Balls? is here. It's a full 15 round run in your browser: fill your ticket, watch the drum, fire the cannon and see whose balls hold up. We built it to find out one thing: does the lottery bet make you want one more run?",
+        sections: [
+          { title: "What's in the demo",
+            items: [
+              "20 Rollies in 5 families: Fluffs, Toughies, Zoomies, Chaos and Spooks.",
+              "Signature moves for the Fluffs and Toughies, with a close-up the first time you see each one.",
+              "10 Power Balls for the cannon, and every Rollie reacts to each of them in its own way.",
+              "15 rounds with three bosses, a Ball Shop, modifiers, charms and round modifiers.",
+              "Unlocks between runs, a Notebook with practice fights and a playground on the title screen.",
+              "Cartoon gore, with a switch in the main menu if you prefer it clean."
+            ] },
+          { title: "Your feedback",
+            items: [
+              "After round 3 the game asks one quick question, and at the end of a run there are three more.",
+              "Every answer helps us decide what the full game becomes."
+            ] }
+        ],
+        outro: "Thank you for playing. If you enjoy it, a short comment helps a lot, and the wishlist is the best way to hear when the full game is out."
+      }
+    ],
+    release: null,
+    download: null,
+    itch: null
+  },
+  {
     slug: "grass-to-mars",
     title: "Get Your Grass to Mars",
     status: "demo",
@@ -424,6 +545,151 @@ window.NM_GAMES = [
       }
     },
     release: { repo: "neonmoss-studio/neonmoss", asset: "HOURSPIRE_Demo_Instalator.exe" },
+    download: null,
+    itch: null
+  }
+  ,{
+    slug: "lootfall",
+    title: "Lootfall: The Forgotten Light",
+    status: "demo",
+    cover: "assets/games/lootfall.jpg",
+    accent: "lime",
+    engine: "Godot",
+    tags: ["2D", "action RPG", "pixel art"],
+    desc: {
+      pl: "Mroczny action RPG 2D w neonowym pixel arcie. Ludzie zapomnieli, czym jest dobro, a Portal pod Kryptą wypuścił koszmary. Wybierz jednego z czterech bohaterów, przebij się przez skażone krainy i krypty, zbieraj łupy, rozwijaj postać i zanieś ostatni płomień aż do Portalu.",
+      en: "A dark 2D action RPG in neon pixel art. People have forgotten what goodness is, and a Portal beneath the Crypt has let the nightmares out. Pick one of four heroes, fight through corrupted lands and crypts, collect loot, build your character and carry the last flame down to the Portal."
+    },
+    play: "games/lootfall/",
+    note: { pl: "Ok. 105 MB do pobrania. Dźwięk startuje po kliknięciu.",
+            en: "About 105 MB to download. Sound starts after you click." },
+    dlInfo: { pl: "Demo w przeglądarce działa wszędzie, ale wersja na Windows ładuje się szybciej i chodzi płynniej, zwłaszcza w dużych walkach. Obie wersje to to samo 30 minutowe demo.",
+              en: "The browser demo runs everywhere, but the Windows version loads faster and runs smoother, especially in big fights. Both versions are the same 30-minute demo." },
+    controls: [
+      { k: "W A S D", pl: "ruch", en: "move" },
+      { k: "LPM / LMB", pl: "atak w stronę kursora", en: "attack towards the cursor" },
+      { k: "PPM / RMB / Shift", pl: "umiejętność klasy", en: "class skill" },
+      { k: "Spacja / Space", pl: "przewrót", en: "dodge roll" },
+      { k: "F", pl: "parowanie", en: "parry" },
+      { k: "E / R", pl: "mikstura życia / many", en: "life / mana potion" },
+      { k: "3 4 5 6", pl: "kamienie umiejętności", en: "skill gems" },
+      { k: "T", pl: "portal do obozu", en: "portal to camp" },
+      { k: "B", pl: "plecak", en: "backpack" },
+      { k: "C", pl: "karta postaci", en: "character sheet" },
+      { k: "P", pl: "drzewko pasywne", en: "passive tree" },
+      { k: "M", pl: "Atlas Wygnańca", en: "Exile's Atlas" },
+      { k: "G", pl: "okno kamieni umiejętności", en: "skill gems window" },
+      { k: "Esc", pl: "pauza", en: "pause" }
+    ],
+    // Źródła (1920x1200): Desktop\LOOTFALLGAMES\strona_gotowa\lootfall\img (strona gry od Dawida)
+    shots: ["menu", "camp", "classes", "fire", "combat", "crypt_intro",
+            "crypt", "boss", "dryads_lair", "atlas", "passive_tree", "inventory"],
+    about: {
+      en: {
+        tagline: "One last flame. One forgotten world. Close the Portal.",
+        intro: "People forgot what goodness is, and their hearts grew cold and empty. Then a Portal opened beneath the Crypt. Devils, wraiths and nightmares came out of the rift between worlds. The earth rots, the sky bleeds red, and at the edge of the dead forest only one flame still burns. You are the last one who still remembers.",
+        sections: [
+          { title: "Light the last flame", shot: 2,
+            text: "The Camp of the Last Flame is the only safe place left. Rest by the fire, refill your potions at the alchemist, upgrade your gear at the blacksmith and take quests from the people who still hold out. Every trip into the dark starts and ends here." },
+          { title: "Choose who you are", shot: 3,
+            text: "Four heroes stand around the fire.",
+            bullets: ["Warrior: fights up close, with more life and armour.",
+                      "Archer: fast, precise and deadly from a distance.",
+                      "Mage: frost, fire and lightning, with faster mana regeneration.",
+                      "Necromancer: talks to the dead and makes them rise. The more corpses around, the stronger he gets."] },
+          { title: "Burn through the corrupted lands", shot: 4,
+            text: "Leave the camp and walk into the Edge of the Dead Forest, the Hanged Grove and the Whispering Bog. Enemies come in packs, champions carry extra powers like Explosive, Vampiric or Icy, and every elemental hit has its own look and sound. Set them on fire and watch it spread." },
+          { title: "Descend into the crypts", shot: 6,
+            text: "Under every land lies a crypt. Go down through the gate, clear the floors and face what is waiting at the bottom. Each crypt tells a piece of the story of how the world forgot." },
+          { title: "Face the guardians", shot: 8,
+            text: "Bosses guard the way forward. They have two phases, fly into a frenzy when they are hurt and hit hard enough to make you use that dodge roll. The music changes when they notice you." },
+          { title: "Loot, build, repeat", shot: 11,
+            text: "Pick up items, orbs and stones, craft at the blacksmith and grow your hero on a large passive tree. Small nodes add up, notable nodes change how you play, and synergies reward a build that fits together." }
+        ],
+        features: [
+          "A dark 2D action RPG in neon pixel art, inspired by Path of Exile 2 and Diablo",
+          "Four classes with their own skills and two ascendancies each",
+          "Four acts, 13 lands, 9 crypts and 10 bosses with two phases (the demo covers Act I)",
+          "Around 60 enemy types and champions with extra powers",
+          "Loot with rarities, sets, orbs, socketed stones and crafting",
+          "A large passive tree with notable nodes, keystones and synergies",
+          "Skill gems you can swap and combine",
+          "The Exile's Atlas: a map of the whole world with waypoints",
+          "Two visual styles: Neon and Pixel Art, switchable any time",
+          "Flickering lights, real flames, lightning and frost that look the part",
+          "Your progress saves automatically"
+        ]
+      },
+      pl: {
+        tagline: "Ostatni płomień. Zapomniany świat. Zamknij Portal.",
+        intro: "Ludzie zapomnieli, czym jest dobro, a ich serca stały się zimne i puste. Wtedy pod Kryptą otworzył się Portal. Z wyrwy między światami wyszły diabły, upiory i koszmary. Ziemia gnije, niebo krwawi na czerwono, a na skraju martwego lasu płonie już tylko jeden płomień. Jesteś ostatnim, kto jeszcze pamięta.",
+        sections: [
+          { title: "Rozpal ostatni płomień", shot: 2,
+            text: "Obóz Ostatniego Płomienia to jedyne bezpieczne miejsce, jakie zostało. Odpocznij przy ogniu, uzupełnij mikstury u alchemika, ulepsz sprzęt u kowala i bierz zadania od ludzi, którzy wciąż się trzymają. Każda wyprawa w ciemność zaczyna się i kończy tutaj." },
+          { title: "Wybierz, kim jesteś", shot: 3,
+            text: "Przy ognisku stoi czworo bohaterów.",
+            bullets: ["Wojownik: walczy z bliska, ma więcej życia i pancerza.",
+                      "Łucznik: szybki, precyzyjny i zabójczy z dystansu.",
+                      "Mag: mróz, ogień i błyskawice, szybciej odnawia manę.",
+                      "Nekromanta: rozmawia z umarłymi i każe im powstać. Im więcej trupów wokół, tym jest silniejszy."] },
+          { title: "Przepal się przez skażone krainy", shot: 4,
+            text: "Wyjdź z obozu na Skraj Martwego Lasu, do Gaju Wisielców i na Szepczące Bagno. Wrogowie chodzą stadami, czempioni mają dodatkowe moce, jak Wybuchowy, Wampiryczny czy Lodowy, a każde trafienie żywiołem ma swój wygląd i dźwięk. Podpal ich i patrz, jak ogień się rozchodzi." },
+          { title: "Zejdź do krypt", shot: 6,
+            text: "Pod każdą krainą leży krypta. Zejdź przez bramę, oczyść kolejne piętra i stań przed tym, co czeka na dole. Każda krypta opowiada kawałek historii o tym, jak świat zapomniał." },
+          { title: "Stań przed strażnikami", shot: 8,
+            text: "Bossowie strzegą drogi naprzód. Mają dwie fazy, wpadają w szał, gdy są ranni, i biją tak mocno, że przewrót naprawdę się przydaje. Muzyka zmienia się, gdy cię zauważą." },
+          { title: "Łup, buduj, powtarzaj", shot: 11,
+            text: "Zbieraj przedmioty, orby i kamienie, twórz sprzęt u kowala i rozwijaj bohatera na dużym drzewku pasywnym. Małe węzły się sumują, ważne węzły zmieniają styl gry, a synergie nagradzają build, który do siebie pasuje." }
+        ],
+        features: [
+          "Mroczny action RPG 2D w neonowym pixel arcie, inspirowany Path of Exile 2 i Diablo",
+          "Cztery klasy z własnymi umiejętnościami i dwiema specjalizacjami każda",
+          "Cztery akty, 13 krain, 9 krypt i 10 bossów z dwiema fazami (demo obejmuje Akt I)",
+          "Około 60 rodzajów wrogów i czempioni z dodatkowymi mocami",
+          "Łupy z rzadkością, zestawami, orbami, kamieniami w gniazdach i craftingiem",
+          "Duże drzewko pasywne z ważnymi węzłami, kluczowymi węzłami i synergiami",
+          "Kamienie umiejętności, które możesz wymieniać i łączyć",
+          "Atlas Wygnańca: mapa całego świata z punktami podróży",
+          "Dwa style graficzne: Neon i Pixel Art, do zmiany w każdej chwili",
+          "Migoczące światła, prawdziwe płomienie, błyskawice i mróz, które wyglądają jak trzeba",
+          "Postęp zapisuje się automatycznie"
+        ]
+      }
+    },
+    // Devlog (tylko po angielsku). Linki do itch i wishlisty dopiszemy, gdy gra będzie na itch.
+    devlog: [
+      {
+        version: "0.1",
+        date: "2026-11-30",
+        title: "The first descent: the Lootfall demo is out",
+        intro: "The first public demo of Lootfall is here. It is 30 minutes of the first act: the camp, the first lands, the first crypts and the first boss. We built it to find out one thing: is the descent fun? Play it in the browser or on Windows, and tell us what you think.",
+        sections: [
+          { title: "What's in the demo",
+            items: [
+              "Four classes: Warrior, Archer, Mage and Necromancer, each with its own skill and two ascendancies.",
+              "The Camp of the Last Flame with a blacksmith, an alchemist, a trader and a cartographer.",
+              "Act I, The Dead Forest: open lands, crypts below them and their guardians.",
+              "The Exile's Atlas: every place in the world on one map, with waypoints and routes.",
+              "Two visual styles. Switch between Neon and Pixel Art at any time with \"Change Style\" in the main menu."
+            ] },
+          { title: "Made for this demo",
+            items: [
+              "A new world map in the style of a PoE atlas.",
+              "Fire now looks like fire: real flames on burning enemies, fire pillars and fireballs.",
+              "Every land has its own ground colour, and the crypts use the classic top-down view.",
+              "Music for the menu, the first land and boss fights."
+            ] },
+          { title: "Your feedback",
+            items: [
+              "The demo ends after 30 minutes of play with a thank-you screen.",
+              "Every comment helps us shape the full game."
+            ] }
+        ],
+        outro: "Thank you for playing. If you enjoy it, a rating and a short comment on itch help a lot, and the wishlist is the best way to hear when the full game is out."
+      }
+    ],
+    // Wersja na Windows z GitHub Releases (plik od Dawida: strona_gotowa\lootfall\download\LootfallDemo_Windows.zip)
+    release: { repo: "neonmoss-studio/neonmoss", asset: "LootfallDemo_Windows.zip" },
     download: null,
     itch: null
   }
